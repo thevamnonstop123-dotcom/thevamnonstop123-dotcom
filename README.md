@@ -9,12 +9,6 @@ I’m a **Full-Stack Developer** based in **Myanmar**. I build web applications 
 
 ## `~/work` Featured projects
 
-### [OTM Gym](https://github.com/thevamnonstop123-dotcom/backend-gym)
-
-As team lead, I was responsible for authentication, role-based access control (RBAC), and staff management.
-
-**Backend** · Node.js, Express, MySQL, Sequelize
-
 ### Bookmark Manager
 
 I’m building a full-stack app to organize and retrieve my bookmarks.
